@@ -1,3 +1,24 @@
+[Compare changes](https://github.com/stacksjs/gitlint/compare/v0.1.8...v0.1.9)
+
+## 🐛 Bug Fixes
+
+- **install**: let package managers link gitlint ([0c084ce](https://github.com/stacksjs/gitlint/commit/0c084ce)) _(by Chris)_
+- **docs**: use the config keys bunpress actually has ([193cbba](https://github.com/stacksjs/gitlint/commit/193cbba)) _(by Chris)_
+
+## 💚 Continuous Integration
+
+- name the Pantry publish token PANTRY_TOKEN ([5799e6e](https://github.com/stacksjs/gitlint/commit/5799e6e)) _(by Chris)_
+
+## 🔧 Chores
+
+- run bun-git-hooks, not the unrelated npm 'git-hooks' ([82d4607](https://github.com/stacksjs/gitlint/commit/82d4607)) _(by Chris)_
+- release through @stacksjs/bumpx, not the unrelated npm 'bumpx' ([176a666](https://github.com/stacksjs/gitlint/commit/176a666)) _(by Chris)_
+
+## Contributors
+
+- _Chris_
+- _Chris Breuer_
+
 [Compare changes](https://github.com/stacksjs/gitlint/compare/v0.1.7...v0.1.8)
 
 ## ⚡ Performance Improvements
